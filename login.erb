@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <title>Login</title>
+        <meta charset="utf-8">
+        <meta name="viewport">
+    </head>
+    <body>
+        <h1>Login</h1>
+        <form action="/login" method="post">
+            <input type="text" name="email" placeholder="Email" required>
+            <input type="password" name="senha" placeholder="Senha" required minlength="8">
+            <input type="submit">
+        </form>
+        <h1>Cadastro</h1>
+        <form action="/cadastro" method="post">
+            <input type="text" name="nome" placeholder="Nome" required>
+            <input type="text" name="email" placeholder="Email" required>
+            <input type="password" name="senha" placeholder="Senha" required minlength="8">
+            <input type="submit">
+        </form>
+    </body>
+</html>
